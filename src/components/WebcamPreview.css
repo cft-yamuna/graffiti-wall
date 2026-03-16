@@ -1,0 +1,44 @@
+.webcam-preview {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  width: 160px;
+  height: 120px;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  z-index: 20;
+  overflow: hidden;
+}
+.webcam-preview video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+.webcam-zone {
+  position: absolute;
+  border: 2px solid rgba(0, 255, 100, 0.7);
+  border-radius: 2px;
+  pointer-events: none;
+}
+.webcam-dim {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+.webcam-dim-top {
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.webcam-dim-bottom {
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.webcam-dim-left {
+  left: 0;
+}
+.webcam-dim-right {
+  right: 0;
+}

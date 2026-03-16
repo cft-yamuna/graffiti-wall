@@ -1,0 +1,50 @@
+.color-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.88);
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  z-index: 10;
+  transition: transform 0.25s ease-out, opacity 0.25s ease-out;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  pointer-events: none;
+}
+.color-panel.open {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+.swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 36px);
+  gap: 8px;
+  justify-content: center;
+}
+.color-swatch {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: 3px solid transparent;
+}
+.color-swatch.selected {
+  border-color: white;
+}
+.color-swatch.hovered {
+  transform: scale(1.2);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+.panel-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: 'Permanent Marker', cursive;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+}

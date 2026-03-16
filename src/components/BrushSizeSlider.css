@@ -1,0 +1,31 @@
+.brush-slider {
+  width: 100%;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.15s;
+}
+.brush-slider.hovered {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+.brush-slider.grabbed,
+.brush-slider.dragging {
+  border: 2px solid white;
+}
+.brush-slider-fill {
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 18px;
+  transition: width 0.05s;
+}
+.brush-slider-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-family: 'Permanent Marker', cursive;
+  font-size: 12px;
+}
